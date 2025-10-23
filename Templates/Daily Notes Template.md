@@ -29,7 +29,6 @@ sorting: [priorityDescending]
 
 ---
 
-![[Meditations#^3ce855]]
 
 
 ## 📓 Daily Log 
@@ -49,9 +48,7 @@ SORT file.ctime asc
 ## ☑ Shutdown Review 
 
 - [ ] Inbox zero 
-	- [ ] talbertr@gvsu.edu
-	- [ ] talbertr@mail.gvsu.edu
-	- [ ] robert.talbert@gmail.com
+	- [ ] (add a list item for each email account)
 	- [ ] Google Keep -- Inbox list and general notes 
 	- [ ] ToDoist 
 - [ ] Check in on Envisioned Week in weekly note
